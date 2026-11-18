@@ -54,3 +54,4 @@ Web platform that lets healthcare professionals analyze large clinical datasets.
 
 - Cyberbootcamp Málaga 2026: advanced cybersecurity track.
 - Cybersecurity course, University of Málaga and INCIBE: corporate attack techniques and offensive security.
+- init.g(), GSEC Málaga: cibersecurity and AI at Google office.
