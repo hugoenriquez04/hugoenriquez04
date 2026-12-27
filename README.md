@@ -1,57 +1,58 @@
-# About Hugo 
+# Hugo Enríquez Jiménez
 
-Fifth-year Computer Engineering and Mathematics student at the University of Málaga, focused on cybersecurity, data engineering and backend development. I enjoy turning complex problems into clean, secure and well-structured solutions, and I'm looking for projects where I can keep growing while delivering real value.
+**Double Degree in Computer Engineering & Mathematics (5th Year) @ University of Málaga**  
+Focused on **Machine Learning & Data Engineering** — turning complex data problems into clean, scalable, and well-structured systems.
+
+Málaga, Spain · [LinkedIn](https://www.linkedin.com/in/hugo-enriquez-jimenez) · [Email](mailto:hugo.enriquez.jim@gmail.com)
 
 ---
 
 ## Tech Stack
 
-| | |
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | Python, Java, C++, SQL, Haskell |
-| **Data & ML** | EDA, Feature Engineering, Random Forest, Clustering (K-Means, GMM, DBSCAN) |
-| **Security** | Defensive security, Ethical Hacking |
-| **Tools & Cloud** | Git, Docker, Postman, Oracle Cloud Infrastructure (OCI), Oracle APEX |
+| **Languages** | Python, Go, Java, C++, SQL (PL/SQL), R, Scala, Haskell |
+| **ML & Data Science** | PyTorch, TensorFlow/Keras, scikit-learn, NumPy, Pandas, SciPy, Matplotlib/Seaborn |
+| **Backend, Cloud & Security** | FastAPI, Spring Boot, Oracle DB, Docker, Git, OCI, Oracle APEX, Postman, LLM Security |
 
 ---
 
 ## Featured Projects
 
-### [Malackathon 2026: Clustering the Star](https://github.com/hugoenriquez04/Malackathon2026)
-*Finalist, III Malackathon (University of Málaga), Mercedes-Benz Group Services Madrid challenge*
+### [III Malackathon 2026: Clustering the Star](https://github.com/hugoenriquez04/StarCluster)
+*Finalist — Mercedes-Benz Group Services challenge (Oct 2026)*
 
-Customer segmentation using unsupervised learning on a real company dataset, split by country and channel (B2B/B2C).
-- Data cleaning, feature engineering and `RobustScaler` scaling.
-- Multi-criteria comparison of K-Means, GMM, Agglomerative Clustering and DBSCAN (Silhouette, Davies-Bouldin, Calinski-Harabasz, ARI).
-- Validation with 3D PCA and Jackknife stability analysis (median ARI of 0.972).
-- Business profiling into data-driven buyer personas with marketing recommendations.
+Two-stage unsupervised customer segmentation pipeline on real Mercedes-Benz customer data (Switzerland & Austria, B2B/B2C).
+- Built data cleaning, feature engineering, and outlier-robust scaling (`RobustScaler`) in Python (`scikit-learn`).
+- Benchmarked K-Means, GMM, Agglomerative Clustering, and DBSCAN using multi-criteria metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz).
+- Validated cluster separability and stability via 3D PCA and Jackknife Clustering (median ARI 0.972).
+- Translated segments into actionable customer profiles and marketing recommendations for the distribution network.
 
-**Stack:** Python, scikit-learn, PCA
+**Stack:** Python, scikit-learn, PCA, Pandas, NumPy
 
 ### [Hack the World Cup 26: World Cup Analytics](https://github.com/hugoenriquez04/WorldCupAnalytics)
-*4th place, Oracle Spain*
+*Finalist (4th Place Nationally) — Oracle Spain (Mar – May 2026)*
 
-Predictive platform for 2026 World Cup matches, built on Oracle Cloud Infrastructure.
-- Random Forest model using ELO ratings and historical metrics.
-- Web application developed with Oracle APEX.
-- Generative AI integration for natural language queries and match predictions.
+Cloud-native predictive platform for 2026 World Cup matches deployed on Oracle Cloud Infrastructure.
+- Co-architected on OCI, Oracle Autonomous Database (PL/SQL), and Oracle APEX.
+- Contributed to Random Forest predictive modeling (Elo ratings & historical metrics) in OCI Data Science.
+- Integrated predictive analytics with a generative AI conversational agent for natural-language queries.
 
-**Stack:** Python, SQL, OCI, Oracle APEX
+**Stack:** Python, PL/SQL, OCI, OCI Data Science, Oracle Autonomous DB, Oracle APEX
 
-### [Gauss Project](https://github.com/hugoenriquez04/ProyectoGauss)
-*BHS Award for Communication and Feature Integration, Malackathon 2025*
+### [II Malackathon: Gauss Project](https://github.com/hugoenriquez04/ProjectGauss)
+*Best Communication & Feature Integration Award — BHS (Oct 2025)*
 
-Web platform that lets healthcare professionals analyze large clinical datasets.
-- Outlier detection and feature engineering.
-- Patient data protection and column normalization.
-- Interactive AI assistant.
+Mental-health analytics web platform with a 3-tier architecture and Python backend.
+- Delivered real-time dynamic charts and a natural-language analytics assistant.
+- Built a reproducible data-cleaning and EDA pipeline: PII anonymization, ICD-10/ISO standardization, IQR/Z-score outlier detection, and clinical feature engineering.
 
-**Stack:** Python, SQL, Oracle
+**Stack:** Python, FastAPI, React, TypeScript, Vite
 
 ---
 
-## Training
+## Additional Training
 
-- Cyberbootcamp Málaga 2026: advanced cybersecurity track.
-- Cybersecurity course, University of Málaga and INCIBE: corporate attack techniques and offensive security.
-- init.g(), GSEC Málaga: cibersecurity and AI at Google office.
+- **init.g() — Google Safety Engineering Center (GSEC)** *(Nov 2026)*: Red Team CTF (prompt injection & privilege escalation), LLM security, malware analysis, threat intelligence, and an introductory Google ADK agent session.
+- **Cyber Bootcamp Málaga 2026 — UMA, NICS Lab & Google** *(Jul – Oct 2026)*: Advanced track (DevSecOps, AI security, post-quantum cryptography, digital forensics, ethical hacking) + live workshop and DFIR ransomware escape room for high school students.
+- **Offensive Security & Corporate Defense — UMA, INCIBE & AllPentesting** *(Nov 2025)*: Offensive security labs with BadUSB (Digispark ATtiny85) and PowerShell alongside corporate defense against social engineering and endpoint threats.
