@@ -25,7 +25,7 @@ Málaga, Spain · [LinkedIn](https://www.linkedin.com/in/hugo-enriquez-jimenez) 
 Two-stage unsupervised customer segmentation pipeline on real Mercedes-Benz customer data (Switzerland & Austria, B2B/B2C).
 - Built data cleaning, feature engineering, and outlier-robust scaling (`RobustScaler`) in Python (`scikit-learn`).
 - Benchmarked K-Means, GMM, Agglomerative Clustering, and DBSCAN using multi-criteria metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz).
-- Validated cluster separability and stability via 3D PCA and Jackknife Clustering (median ARI 0.972).
+- Validated cluster separability and stability via 3D PCA and Jackknife Clustering.
 - Translated segments into actionable customer profiles and marketing recommendations for the distribution network.
 
 **Stack:** Python, scikit-learn, PCA, Pandas, NumPy
