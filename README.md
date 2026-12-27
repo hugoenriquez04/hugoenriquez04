@@ -1,7 +1,7 @@
 # Hugo Enríquez Jiménez
 
-**Double Degree in Computer Engineering & Mathematics (5th Year) @ University of Málaga**  
-Focused on **Machine Learning & Data Engineering** — turning complex data problems into clean, scalable, and well-structured systems.
+**Double Degree in Computer Engineering & Mathematics (5th Year)**      
+Focused on **Machine Learning & Data Engineering**
 
 Málaga, Spain · [LinkedIn](https://www.linkedin.com/in/hugo-enriquez-jimenez) · [Email](mailto:hugo.enriquez.jim@gmail.com)
 
